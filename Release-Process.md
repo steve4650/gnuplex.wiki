@@ -8,3 +8,4 @@ Process to release a new version:
 - `bundle exec rake build`
 - `git commit -m "INSERT_THE_NEW_VERSION_HERE"`
 - `git push origin release`
+- Make sure [the release branch's CI](https://github.com/janie314/gnuplex/tree/release) passes
