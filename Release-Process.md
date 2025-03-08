@@ -1,11 +1,9 @@
 Process to release a new version:
 
 - [ ] Merge everything you need into main.
-- [ ]  Ensure [this file in main](https://github.com/janie314/gnuplex/blob/main/backend/consts/consts.go) reports the correct version.
-- [ ]  `git checkout release`
-- [ ]  `git merge main`
-- [ ]  Fix merge conflicts.
-- [ ]  `bundle exec rake build`
-- [ ]  `git commit -m "INSERT_THE_NEW_VERSION_HERE"`
-- [ ]  `git push origin release`
-- [ ]  Make sure [the release branch's CI](https://github.com/janie314/gnuplex/tree/release) passes
+- [ ] Ensure [this file in main](https://github.com/janie314/gnuplex/blob/main/backend/consts/consts.go) reports the correct version.
+- [ ] `git checkout release`
+- [ ] `git merge main`
+- [ ] Fix merge conflicts.
+- [ ] `bundle; bundle exec rake build; git commit -m "$(grep -Eo '[[:digit:]]+\.[[:digit:]]+' backend/consts/consts.go)"; git add .; git push origin release`
+- [ ] Make sure [the release branch's CI](https://github.com/janie314/gnuplex/tree/release) passes
