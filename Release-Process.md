@@ -2,7 +2,7 @@ Process to release a new version:
 
 - [ ] Merge everything you need into main.
 - [ ] Ensure [this file in main](https://github.com/janie314/gnuplex/blob/main/backend/consts/consts.go) reports the correct version.
-- [ ] `git checkout main; git pull origin main; git tag "$(grep -Eo '[[:digit:]]+\.[[:digit:]]+' backend/consts/consts.go)"; git push --tags"
+- [ ] `git checkout main; git pull origin main; git tag "$(grep -Eo '[[:digit:]]+\.[[:digit:]]+' backend/consts/consts.go)"; git push --tags"`
 - [ ] `git checkout release; git merge main`
 - [ ] Fix merge conflicts.
 - [ ] `bundle; bundle exec rake build; git commit -m "$(grep -Eo '[[:digit:]]+\.[[:digit:]]+' backend/consts/consts.go)"; git add .; git push origin release`
