@@ -14,6 +14,7 @@ git merge main
 echo "Now fix merge your conflicts!"
 ```
 
+- [ ] Fix your merge conflicts.
 - [ ] Then run:
 
 ```shell
