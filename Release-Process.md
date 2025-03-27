@@ -5,5 +5,5 @@ Process to release a new version:
 - [ ] `git checkout main; git pull origin main; git tag "$(grep -Eo '[[:digit:]]+\.[[:digit:]]+' backend/consts/consts.go)"; git push --tags`
 - [ ] `git checkout release; git merge main`
 - [ ] Fix merge conflicts.
-- [ ] `bundle; bundle exec rake build; git commit -m "$(grep -Eo '[[:digit:]]+\.[[:digit:]]+' backend/consts/consts.go)"; git add .; git push origin release`
+- [ ] `bundle; bundle exec rake build; git commit -m "$(grep -Eo '[[:digit:]]+\.[[:digit:]]+' backend/consts/consts.go) $(./backend/bin/gnuplex -source_hash)"; git add .; git push origin release`
 - [ ] Make sure [the release branch's CI](https://github.com/janie314/gnuplex/tree/release) passes
