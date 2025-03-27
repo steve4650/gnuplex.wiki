@@ -12,6 +12,7 @@ git push --tags
 git checkout release
 git merge main
 echo "Now fix merge your conflicts!"
+```
 
 - [ ] Then run:
 
