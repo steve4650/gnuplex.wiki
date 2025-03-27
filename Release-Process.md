@@ -7,7 +7,7 @@ Process to release a new version:
 ```shell
 git checkout main
 git pull origin main
-git tag "$(grep -Eo \"[[:digit:]]+\.[[:digit:]]+\" backend/consts/consts.go)"
+git tag "$(grep -Eo "[[:digit:]]+\.[[:digit:]]+" backend/consts/consts.go)"
 git push --tags
 git checkout release
 git merge main
