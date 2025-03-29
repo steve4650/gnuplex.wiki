@@ -1,1 +1,1 @@
-Welcome to the gnuplex wiki!
+Welcome to the GNUPlex wiki!
