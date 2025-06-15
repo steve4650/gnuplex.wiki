@@ -17,7 +17,7 @@ To run GNUPlex persistently on a Linux computer:
 1. Set the `gnuplex` user to auto-login.
 1. As the `gnuplelx` user, run `systemctl --user enable --now gnuplex` after installing GNUPlex.
 1. Install [Caddy](https://caddyserver.com/).
-1. Update `/etc/caddy/Caddyfile` to be the following, then run `sudo systemctl restart caddy`.
+1. Update `/etc/caddy/Caddyfile` to be the following, adjusting `http://gnu.plex` as needed.
 
 ```
 {
@@ -28,5 +28,6 @@ http://gnu.plex {
         reverse_proxy localhost:40000
 }
 ```
+6. Run `sudo systemctl restart caddy`.
 
 Now, if you have a local DNS entry `gnu.plex` that points to your media server, you can navigate to [http://gnu.plex](http://gnu.plex) on your local network!
