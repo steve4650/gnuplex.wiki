@@ -7,7 +7,7 @@ Welcome to the GNUPlex wiki!
 
 # To use GNUPlex
 
-Navigate to [http://localhost:40000/](http://localhost:40000/) to access a local GNUPlex installation. 
+Navigate to [http://localhost:40000/](http://localhost:40000/) to access a local GNUPlex installation. Use the "Manage Library" panel to add local directories to your library and specify file extensions to exclude.
 
 # Deploying a persistent media server
 
@@ -15,7 +15,7 @@ To run GNUPlex persistently on a Linux computer:
 
 1. Create a new desktop user `gnuplex`.
 1. Set the `gnuplex` user to auto-login.
-1. As the `gnuplelx` user, run `systemctl --user enable --now gnuplex` after installing GNUPlex.
+1. As the `gnuplex` user, run `systemctl --user enable --now gnuplex` after installing GNUPlex.
 1. Install [Caddy](https://caddyserver.com/).
 1. Update `/etc/caddy/Caddyfile` to be the following, adjusting `http://gnu.plex` as needed.
 
