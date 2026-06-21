@@ -2,7 +2,7 @@ Welcome to the GNUPlex wiki!
 
 # Basic command usage
 
-* Install GNUPlex: `sh <(curl -sL https://gnuplex.janie.page/install.sh)`
+* Install GNUPlex: `sh <(curl -sL https://gnuplex.davisgroup.uk/install.sh)`
 * Update GNUPlex: `gnuplex -upgrade`
 
 # To use GNUPlex
